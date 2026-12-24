@@ -1,0 +1,55 @@
+# Alibaba
+DOMAIN-SUFFIX, a.alimama.cn
+DOMAIN-SUFFIX, click.mz.simba.taobao.com
+DOMAIN-SUFFIX, dsp.simba.taobao.com
+DOMAIN-SUFFIX, fav.simba.taobao.com
+DOMAIN-SUFFIX, m.simba.taobao.com
+DOMAIN-SUFFIX, match.p4p.1688.com
+DOMAIN-SUFFIX, redirect.simba.taobao.com
+DOMAIN-SUFFIX, simba.m.taobao.com
+DOMAIN-SUFFIX, simaba.taobao.com
+DOMAIN-SUFFIX, srd.simba.taobao.com
+DOMAIN-SUFFIX, tns.simba.taobao.com
+
+# Baidu
+DOMAIN-SUFFIX, cpro.baidu.cn
+DOMAIN-SUFFIX, cpro.baidu.com
+DOMAIN-SUFFIX, cpro.baidustatic.com
+DOMAIN-SUFFIX, cpro2.baidu.com
+DOMAIN-SUFFIX, eclick.baidu.com
+DOMAIN-SUFFIX, mobads.baidu.com
+DOMAIN-SUFFIX, mobads-logs.baidu.com
+DOMAIN-SUFFIX, pos.baidu.com
+DOMAIN-SUFFIX, union.baidu.com
+
+# JD & Others
+DOMAIN-SUFFIX, ads.union.jd.com
+DOMAIN-SUFFIX, jzt.jd.com
+DOMAIN-SUFFIX, ads.service.kugou.com
+DOMAIN-SUFFIX, adserviceretry.kglink.cn
+DOMAIN-SUFFIX, adserviceretry.kugou.com
+DOMAIN-SUFFIX, ads.sohu.com
+DOMAIN-SUFFIX, adnet.sohu.com
+DOMAIN-SUFFIX, ad.sina.com.cn
+DOMAIN-SUFFIX, ads.sina.com
+DOMAIN-SUFFIX, ad.qq.com
+DOMAIN-SUFFIX, adsclick.qq.com
+DOMAIN-SUFFIX, adsfile.qq.com
+DOMAIN-SUFFIX, pgdt.gtimg.cn
+DOMAIN-SUFFIX, ugdtimg.com
+DOMAIN-SUFFIX, ad.xiaomi.com
+DOMAIN-SUFFIX, ad1.xiaomi.com
+DOMAIN-SUFFIX, admob.xiaomi.com
+DOMAIN-SUFFIX, adbehavior.ximalaya.com
+DOMAIN-SUFFIX, adse.ximalaya.com
+DOMAIN-SUFFIX, guanggaoad.youku.com
+DOMAIN-SUFFIX, aaxads.com
+DOMAIN-SUFFIX, ads.trafficjunky.net
+DOMAIN-SUFFIX, exoclick.com
+DOMAIN-SUFFIX, juicyads.com
+DOMAIN-SUFFIX, moatads.com
+DOMAIN-SUFFIX, adx.36kr.com
+DOMAIN-SUFFIX, adq.chinaso.com
+
+# 12306
+DOMAIN, ad.12306.cn
