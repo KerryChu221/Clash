@@ -29,3 +29,16 @@ DOMAIN-SUFFIX, claude.ai
 DOMAIN-SUFFIX, claude.com
 DOMAIN-SUFFIX, prodregistryv2.org
 DOMAIN-SUFFIX, siftscience.com
+
+DOMAIN-SUFFIX, gemini.google.com, AI
+DOMAIN-SUFFIX, bard.google.com, AI
+DOMAIN-SUFFIX, aistudio.google.com, AI
+DOMAIN-SUFFIX, makersuite.google.com, AI
+DOMAIN-SUFFIX, ai.google.dev, AI
+DOMAIN-SUFFIX, generativelanguage.googleapis.com, AI
+DOMAIN-SUFFIX, aiplatform.googleapis.com, AI
+DOMAIN-SUFFIX, alkalimakersuite-pa.clients6.google.com, AI
+DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com, AI
+DOMAIN, webchannel-alkalimakersuite-pa.clients6.google.com, AI
+DOMAIN, googleapis.l.google.com, AI
+DOMAIN, generativelanguage.l.google.com, AI
