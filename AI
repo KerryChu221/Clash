@@ -1,8 +1,6 @@
-## Chatgpt
-# 核心域名
 DOMAIN-SUFFIX, openai.com
 DOMAIN-SUFFIX, chatgpt.com
-DOMAIN-SUFFIX.com
+DOMAIN-SUFFIX, ai.com
 DOMAIN-SUFFIX, oaistatic.com
 DOMAIN-SUFFIX, oaiusercontent.com
 
@@ -31,18 +29,3 @@ DOMAIN-SUFFIX, claude.ai
 DOMAIN-SUFFIX, claude.com
 DOMAIN-SUFFIX, prodregistryv2.org
 DOMAIN-SUFFIX, siftscience.com
-
-# Gemini
-DOMAIN-SUFFIX, gemini.google.com
-DOMAIN-SUFFIX, bard.google.com
-DOMAIN-SUFFIXstudio.google.com
-DOMAIN-SUFFIX, makersuite.google.com
-DOMAIN-SUFFIX.google.dev
-DOMAIN-SUFFIX, generativelanguage.googleapis.com
-DOMAIN-SUFFIXplatform.googleapis.com
-DOMAIN-SUFFIX, alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX, proactivebackend-pa.googleapis.com
-DOMAIN, webchannel-alkalimakersuite-pa.clients6.google.com
-DOMAIN, googleapis.l.google.com
-DOMAIN, generativelanguage.l.google.com
-DOMAIN-SUFFIX, googleapis.com
