@@ -1,0 +1,430 @@
+## Other website
+DOMAIN, cdn.angruo.com
+DOMAIN-SUFFIX, v2ex.com
+DOMAIN-SUFFIX, battle.net
+DOMAIN-SUFFIX, blizzard.com
+DOMAIN-SUFFIX, getpricetag.com
+DOMAIN-SUFFIX, m-team.cc
+DOMAIN-SUFFIX, science.org
+DOMAIN-SUFFIX, sciencemag.org
+DOMAIN-SUFFIX, teamviewer.com
+DOMAIN-SUFFIX, receiptcheck.quantumult.app
+DOMAIN-SUFFIX, mojie.app
+DOMAIN-SUFFIX, lycorisrecoil.org
+DOMAIN-SUFFIX, xn--gmq396grzd.com
+DOMAIN, pics.uoepp.com
+DOMAIN-SUFFIX, lyf520.xyz
+DOMAIN, hsex.icu
+DOMAIN, img.955271.com
+DOMAIN, img.388735.com
+DOMAIN, 2027.lhggtc.com
+DOMAIN, yd.flyme.cc
+DOMAIN, hsex.men
+DOMAIN, int.ucloud139.xyz
+DOMAIN, 91porny.com
+DOMAIN, 91quanji.com
+DOMAIN, help.steampowered.com
+DOMAIN, msub.xn--m7r52rosihxm.com
+
+## Top sites
+DOMAIN-SUFFIX, amazon.com
+DOMAIN-SUFFIX, bing.com
+DOMAIN-SUFFIX, bit.ly
+DOMAIN-SUFFIX, bitbucket.org
+DOMAIN-SUFFIX, bloomberg.com
+DOMAIN-SUFFIX, box.net
+DOMAIN-SUFFIX, cl.ly
+DOMAIN-SUFFIX, cocoapods.org
+DOMAIN-SUFFIX, docker.com
+DOMAIN-SUFFIX, dribbble.com
+DOMAIN-SUFFIX, duckduckgo.com
+DOMAIN-SUFFIX, engadget.com
+DOMAIN-SUFFIX, fast.com
+DOMAIN-SUFFIX, feedburner.com
+DOMAIN-SUFFIX, flickr.com
+DOMAIN-SUFFIX, gravatar.com
+DOMAIN-SUFFIX, ift.tt
+DOMAIN-SUFFIX, imgur.com
+DOMAIN-SUFFIX, j.mp
+DOMAIN-SUFFIX, licdn.com
+DOMAIN-SUFFIX, linkedin.com
+DOMAIN-SUFFIX, medium.com
+DOMAIN-SUFFIX, nflxvideo.net
+DOMAIN-SUFFIX, ow.ly
+DOMAIN-SUFFIX, snapchat.com
+DOMAIN-SUFFIX, squarespace.com
+DOMAIN-SUFFIX, stackoverflow.com
+DOMAIN-SUFFIX, staticflickr.com
+DOMAIN-SUFFIX, tumblr.com
+DOMAIN-SUFFIX, twitch.tv
+DOMAIN-SUFFIX, wsj.com
+DOMAIN-SUFFIX, wsj.net
+DOMAIN-SUFFIX, zoom.us
+
+## CDN
+DOMAIN-SUFFIX, akamai.net
+DOMAIN-SUFFIX, akamaihd.net
+DOMAIN-SUFFIX, cloudfront.com
+DOMAIN-SUFFIX, edgecastcdn.net
+DOMAIN-SUFFIX, fastly.net
+DOMAIN-SUFFIX, ssl-images-amazon.com
+
+## BBC
+DOMAIN-SUFFIX, bbc-reporting-api.app
+DOMAIN-SUFFIX, bbc.co.uk
+DOMAIN-SUFFIX, bbc.com
+DOMAIN-SUFFIX, bbc.in
+DOMAIN-SUFFIX, bbc.mp-pxcdn.com
+DOMAIN-SUFFIX, bbc.net.uk
+DOMAIN-SUFFIX, bbci.co.uk
+DOMAIN-SUFFIX, bbcmedia.co.uk
+DOMAIN-SUFFIX, bbcpersian.com
+DOMAIN-SUFFIX, bbcverticals.com
+DOMAIN-SUFFIX, bidi.net.uk
+DOMAIN-KEYWORD, uk-live.akamaized.net
+DOMAIN-KEYWORD, ww-live.akamaized.net
+
+## Blogspot
+DOMAIN-SUFFIX, blogger.com
+DOMAIN-SUFFIX, blogblog.com
+DOMAIN-SUFFIX, blogspot.com
+
+
+## cloudflare
+DOMAIN-SUFFIX, cloudflare.com
+
+## Clubhouse
+DOMAIN-SUFFIX, clubhouseapi.com
+DOMAIN-SUFFIX, clubhouse.pubnub.com
+DOMAIN-SUFFIX, joinclubhouse.com
+DOMAIN-SUFFIX, ap3.agora.io
+
+## digicert
+DOMAIN-SUFFIX, digicert.com
+
+## Dropbox
+DOMAIN-SUFFIX, db.tt
+DOMAIN-SUFFIX, dropbox-dns.com
+DOMAIN-SUFFIX, dropbox.com
+DOMAIN-SUFFIX, dropbox.tech
+DOMAIN-SUFFIX, dropboxapi.com
+DOMAIN-SUFFIX, dropboxbusiness.com
+DOMAIN-SUFFIX, dropboxcaptcha.com
+DOMAIN-SUFFIX, dropboxforum.com
+DOMAIN-SUFFIX, dropboxforums.com
+DOMAIN-SUFFIX, dropboxinsiders.com
+DOMAIN-SUFFIX, dropboxmail.com
+DOMAIN-SUFFIX, dropboxpartners.com
+DOMAIN-SUFFIX, dropboxstatic.com
+DOMAIN-SUFFIX, dropboxusercontent.com
+DOMAIN-SUFFIX, getdropbox.com
+DOMAIN-SUFFIX, amazonaws.com
+
+## DNS Leak
+DOMAIN-SUFFIX, browserleaks.com
+DOMAIN-SUFFIX, dnsleaktest.com
+DOMAIN-SUFFIX, ipinfo.io
+DOMAIN-SUFFIX, ipleak.net
+DOMAIN-SUFFIX, whoer.net
+
+## Facebook
+DOMAIN-SUFFIX, facebook.br
+DOMAIN-SUFFIX, facebook.com
+DOMAIN-SUFFIX, facebook.design
+DOMAIN-SUFFIX, facebook.hu
+DOMAIN-SUFFIX, facebook.in
+DOMAIN-SUFFIX, facebook.nl
+DOMAIN-SUFFIX, facebook.se
+DOMAIN-SUFFIX, facebookmail.com
+DOMAIN-SUFFIX, fb.com
+DOMAIN-SUFFIX, fb.me
+DOMAIN-SUFFIX, fbcdn.net
+DOMAIN-SUFFIX, fbsbx.com
+DOMAIN-SUFFIX, fbwat.ch
+DOMAIN-SUFFIX, freebasics.com
+DOMAIN-SUFFIX, internet.org
+DOMAIN-SUFFIX, m.me
+DOMAIN-SUFFIX, messenger.com
+
+## GitHub
+DOMAIN-SUFFIX, github.com
+DOMAIN-SUFFIX, github.io
+DOMAIN-SUFFIX, githubassets.com
+DOMAIN-SUFFIX, githubusercontent.com
+DOMAIN-SUFFIX, atom.io
+DOMAIN-SUFFIX, dependabot.com
+DOMAIN-SUFFIX, ghcr.io
+DOMAIN-SUFFIX, git.io
+DOMAIN-SUFFIX, github.blog
+DOMAIN-SUFFIX, github.community
+DOMAIN-SUFFIX, github.dev
+DOMAIN-SUFFIX, githubapp.com
+DOMAIN-SUFFIX, githubassets.com
+DOMAIN-SUFFIX, githubhackathon.com
+DOMAIN-SUFFIX, githubnext.com
+DOMAIN-SUFFIX, githubpreview.dev
+DOMAIN-SUFFIX, githubstatus.com
+DOMAIN-SUFFIX, githubuniverse.com
+DOMAIN-SUFFIX, myoctocat.com
+DOMAIN-SUFFIX, opensource.guide
+DOMAIN-SUFFIX, repo.new
+DOMAIN-SUFFIX, thegithubshop.com
+
+## Google
+
+
+
+# Google
+DOMAIN, oauth2.googleapis.com
+DOMAIN, mtalk.google.com
+DOMAIN-SUFFIX, google.com
+DOMAIN-SUFFIX, google.com.hk
+DOMAIN-SUFFIX, googleusercontent.com
+DOMAIN-SUFFIX, gstatic.com
+DOMAIN-SUFFIX, gmail.com
+DOMAIN-SUFFIX, ggpht.com
+DOMAIN-SUFFIX, recaptcha.net
+DOMAIN-SUFFIX, appspot.com
+DOMAIN-SUFFIX, firebaseio.com
+DOMAIN-SUFFIX, android.com
+DOMAIN-SUFFIX, chrome.com
+DOMAIN-SUFFIX, chromium.org
+DOMAIN-SUFFIX, gvt0.com
+DOMAIN-SUFFIX, gvt1.com
+DOMAIN-SUFFIX, gvt3.com
+DOMAIN-SUFFIX, xn--ngstr-lra8j.com
+
+DOMAIN-SUFFIX, app-ads-services.com
+DOMAIN-SUFFIX, app-analytics-services.com
+
+
+## Grok
+DOMAIN-SUFFIX, x.ai
+DOMAIN-SUFFIX, featureassets.org
+
+## Instagram
+DOMAIN-SUFFIX, cdninstagram.com
+DOMAIN-SUFFIX, ig.me
+DOMAIN-SUFFIX, igcdn.com
+DOMAIN-SUFFIX, igtv.com
+DOMAIN-SUFFIX, instagr.am
+DOMAIN-SUFFIX, instagram-brand.com
+DOMAIN-SUFFIX, instagram-engineering.com
+DOMAIN-SUFFIX, instagram-help.com
+DOMAIN-SUFFIX, instagram-press.com
+DOMAIN-SUFFIX, instagram-press.net
+DOMAIN-SUFFIX, instagram.com
+DOMAIN-SUFFIX, instagrampartners.com
+DOMAIN-SUFFIX, threads.net
+IP-CIDR, 31.13.64.0/20, NO-RESOLVE
+
+## Jsdelivr
+DOMAIN-SUFFIX, jsdelivr.com
+DOMAIN-SUFFIX, jsdelivr.net
+DOMAIN-SUFFIX, esm.run
+DOMAIN, cdn.jsdelivr.net
+
+## LINE
+DOMAIN-SUFFIX, line.naver.jp
+DOMAIN-SUFFIX, line.me
+DOMAIN-SUFFIX, line-apps.com
+DOMAIN-SUFFIX, line-cdn.net
+DOMAIN-SUFFIX, line-scdn.net
+DOMAIN-SUFFIX, gcld-line.com
+DOMAIN-SUFFIX, lin.ee
+DOMAIN-SUFFIX, line-apps-beta.com
+DOMAIN-SUFFIX, line-apps-rc.com
+DOMAIN-SUFFIX, line-beta.me
+DOMAIN-SUFFIX, line.biz
+DOMAIN-SUFFIX, linecorp.com
+DOMAIN-SUFFIX, linefriends.com
+DOMAIN-SUFFIX, linefriends.com.tw
+DOMAIN-SUFFIX, linegame.jp
+DOMAIN-SUFFIX, linemobile.com
+DOMAIN-SUFFIX, linemyshop.com
+DOMAIN-SUFFIX, lineshoppingseller.com
+DOMAIN-SUFFIX, linetv.tw
+DOMAIN-SUFFIX, nhncorp.jp
+
+## Nytimes
+DOMAIN-SUFFIX, nyt.com
+DOMAIN-SUFFIX, nyt.net
+DOMAIN-SUFFIX, nytchina.com
+DOMAIN-SUFFIX, nytcn.me
+DOMAIN-SUFFIX, nytco.com
+DOMAIN-SUFFIX, nyti.ms
+DOMAIN-SUFFIX, nytimes.com
+DOMAIN-SUFFIX, nytstyle.com
+DOMAIN-SUFFIX, timestalks.com
+
+## Opera
+DOMAIN, news-af.feednews.com
+DOMAIN, news.opera-api.com
+DOMAIN, ofi-sub.osp.opera.software
+DOMAIN, 0a03yr-skadsdkless.appsflyersdk.com
+DOMAIN, 0a03yr-inapps.appsflyersdk.com
+
+## SoundCloud
+DOMAIN-SUFFIX, soundcloud.com
+DOMAIN-SUFFIX, sndcdn.com
+
+## Spotify
+DOMAIN-SUFFIX, byspotify.com
+DOMAIN-SUFFIX, pscdn.co
+DOMAIN-SUFFIX, scdn.co
+DOMAIN-SUFFIX, spoti.fi
+DOMAIN-SUFFIX, spotify-everywhere.com
+DOMAIN-SUFFIX, spotify.com
+DOMAIN-SUFFIX, spotify.design
+DOMAIN-SUFFIX, spotifycdn.com
+DOMAIN-SUFFIX, spotifycdn.net
+DOMAIN-SUFFIX, spotifycharts.com
+DOMAIN-SUFFIX, spotifycodes.com
+DOMAIN-SUFFIX, spotifyforbrands.com
+DOMAIN-SUFFIX, spotifyjobs.com
+DOMAIN, audio-ak-spotify-com.akamaized.net
+DOMAIN, audio4-ak-spotify-com.akamaized.net
+DOMAIN, cdn-spotify-experiments.conductrics.com
+DOMAIN, heads-ak-spotify-com.akamaized.net
+DOMAIN, heads4-ak-spotify-com.akamaized.net
+DOMAIN, spotify.com.edgesuite.net
+DOMAIN, spotify.map.fastly.net
+DOMAIN, spotify.map.fastlylb.net
+IP-ASN, 54113, NO-RESOLVE
+
+## telegram
+DOMAIN-SUFFIX, imem.app
+DOMAIN-SUFFIX, swiftgram.app
+DOMAIN-SUFFIX, cdn-telegram.org
+DOMAIN-SUFFIX, comments.app
+DOMAIN-SUFFIX, contest.com
+DOMAIN-SUFFIX, graph.org
+DOMAIN-SUFFIX, legra.ph
+DOMAIN-SUFFIX, mbrx.app
+DOMAIN-SUFFIX, quiz.directory
+DOMAIN-SUFFIX, stel.com
+DOMAIN-SUFFIX, t.me
+DOMAIN-SUFFIX, tdesktop.com
+DOMAIN-SUFFIX, telega.one
+DOMAIN-SUFFIX, telegra.ph
+DOMAIN-SUFFIX, telegram-cdn.org
+DOMAIN-SUFFIX, telegram.dog
+DOMAIN-SUFFIX, telegram.me
+DOMAIN-SUFFIX, telegram.org
+DOMAIN-SUFFIX, telegram.space
+DOMAIN-SUFFIX, telegramdownload.com
+DOMAIN-SUFFIX, telesco.pe
+DOMAIN-SUFFIX, tg.dev
+DOMAIN-SUFFIX, tx.me
+DOMAIN-SUFFIX, usercontent.dev
+DOMAIN-KEYWORD, nicegram
+IP-CIDR, 109.239.140.0/24, NO-RESOLVE
+IP-CIDR, 149.154.160.0/20, NO-RESOLVE
+IP-CIDR, 91.108.4.0/22, NO-RESOLVE
+IP-CIDR, 91.108.8.0/22, NO-RESOLVE
+IP-CIDR, 91.108.12.0/22, NO-RESOLVE
+IP-CIDR, 91.108.16.0/22, NO-RESOLVE
+IP-CIDR, 91.108.56.0/22, NO-RESOLVE
+IP6-CIDR, 2001:67c:4e8::/48, NO-RESOLVE
+IP6-CIDR, 2001:b28:f23c::/47, NO-RESOLVE
+IP6-CIDR, 2001:b28:f23f::/48, NO-RESOLVE
+IP6-CIDR, 2a0a:f280::/29, NO-RESOLVE
+IP-ASN, 211157, NO-RESOLVE
+IP-ASN, 44907, NO-RESOLVE
+IP-ASN, 59930, NO-RESOLVE
+IP-ASN, 62014, NO-RESOLVE
+IP-ASN, 62041, NO-RESOLVE
+
+## twitter
+DOMAIN-SUFFIX, twimg.com
+DOMAIN-SUFFIX, twitter.com
+DOMAIN-SUFFIX, t.co
+DOMAIN-SUFFIX, ads-twitter.com
+DOMAIN-SUFFIX, cms-twdigitalassets.com
+DOMAIN-SUFFIX, periscope.tv
+DOMAIN-SUFFIX, pscp.tv
+DOMAIN-SUFFIX, tellapart.com
+DOMAIN-SUFFIX, tweetdeck.com
+DOMAIN-SUFFIX, twitpic.com
+DOMAIN-SUFFIX, twitter.biz
+DOMAIN-SUFFIX, twitter.jp
+DOMAIN-SUFFIX, twittercommunity.com
+DOMAIN-SUFFIX, twitterflightschool.com
+DOMAIN-SUFFIX, twitterinc.com
+DOMAIN-SUFFIX, twitteroauth.com
+DOMAIN-SUFFIX, twitterstat.us
+DOMAIN-SUFFIX, twtrdns.net
+DOMAIN-SUFFIX, twttr.com
+DOMAIN-SUFFIX, twttr.net
+DOMAIN-SUFFIX, twvid.com
+DOMAIN-SUFFIX, vine.co
+DOMAIN-SUFFIX, x.com
+
+## V2ray
+DOMAIN-SUFFIX, v2ray.com
+DOMAIN-SUFFIX, v2ray.cool
+DOMAIN-SUFFIX, v2fly.org
+
+## Vimeo
+DOMAIN-SUFFIX, vhx.tv
+DOMAIN-SUFFIX, vhxqa1.com
+DOMAIN-SUFFIX, vhxqa2.com
+DOMAIN-SUFFIX, vhxqa3.com
+DOMAIN-SUFFIX, vhxqa4.com
+DOMAIN-SUFFIX, vhxqa6.com
+DOMAIN-SUFFIX, vimeo-staging.com
+DOMAIN-SUFFIX, vimeo-staging2.com
+DOMAIN-SUFFIX, vimeo.com
+DOMAIN-SUFFIX, vimeo.fr
+DOMAIN-SUFFIX, vimeobusiness.com
+DOMAIN-SUFFIX, vimeocdn.com
+DOMAIN-SUFFIX, vimeogoods.com
+DOMAIN-SUFFIX, vimeoondemand.com
+DOMAIN-SUFFIX, vimeostatus.com
+DOMAIN-SUFFIX, livestream.com
+
+## WhatsApp
+DOMAIN-SUFFIX, whatsapp.net
+DOMAIN-SUFFIX, whatsapp.com
+DOMAIN-SUFFIX, wa.me
+DOMAIN-SUFFIX, whatsapp-plus.info
+DOMAIN-SUFFIX, whatsapp-plus.me
+DOMAIN-SUFFIX, whatsapp-plus.net
+DOMAIN-SUFFIX, whatsapp.cc
+DOMAIN-SUFFIX, whatsapp.info
+DOMAIN-SUFFIX, whatsapp.org
+DOMAIN-SUFFIX, whatsapp.tv
+DOMAIN-SUFFIX, whatsappbrand.com
+IP-CIDR, 18.194.0.0/15, NO-RESOLVE
+IP-CIDR, 34.224.0.0/12, NO-RESOLVE
+
+## wikipedia
+DOMAIN-SUFFIX, wikipedia.org
+DOMAIN-SUFFIX, wikimedia.org
+DOMAIN-SUFFIX, wikisource.org
+DOMAIN-SUFFIX, mediawiki.org
+DOMAIN-SUFFIX, wikibooks.org
+DOMAIN-SUFFIX, wikidata.org
+DOMAIN-SUFFIX, wikimediafoundation.org
+DOMAIN-SUFFIX, wikinews.org
+DOMAIN-SUFFIX, wikiquote.org
+DOMAIN-SUFFIX, wikiversity.org
+DOMAIN-SUFFIX, wikivoyage.org
+DOMAIN-SUFFIX, wiktionary.org
+DOMAIN-SUFFIX, wmfusercontent.org
+DOMAIN-SUFFIX, w.wiki
+# Wikimedia Cloud Services
+DOMAIN-SUFFIX, toolforge.org
+DOMAIN-SUFFIX, wikimediacloud.org
+DOMAIN-SUFFIX, wmcloud.org
+DOMAIN-SUFFIX, wmflabs.org
+
+## Wordpress
+DOMAIN-SUFFIX, videopress.com
+DOMAIN-SUFFIX, w.org
+DOMAIN-SUFFIX, wordpress.com
+DOMAIN-SUFFIX, wordpress.org
+DOMAIN-SUFFIX, wordpress.tv
+DOMAIN-SUFFIX, wp-themes.com
+DOMAIN-SUFFIX, wp.com
+DOMAIN-SUFFIX, wpvip.com
