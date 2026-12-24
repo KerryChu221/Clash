@@ -1,0 +1,33 @@
+## Chatgpt
+# 核心域名
+DOMAIN-SUFFIX, openai.com
+DOMAIN-SUFFIX, chatgpt.com
+DOMAIN-SUFFIX, ai.com
+DOMAIN-SUFFIX, oaistatic.com
+DOMAIN-SUFFIX, oaiusercontent.com
+
+# API / CDN / 认证 / 风控
+DOMAIN, chat.openai.com.cdn.cloudflare.net
+DOMAIN, openai.com.cdn.cloudflare.net
+DOMAIN, openai-api.arkoselabs.com
+DOMAIN-SUFFIX, api.revenuecat.com
+DOMAIN-SUFFIX, auth0.com
+DOMAIN-SUFFIX, challenges.cloudflare.com
+DOMAIN-SUFFIX, client-api.arkoselabs.com
+DOMAIN-SUFFIX, openaiapi-site.azureedge.net
+DOMAIN-SUFFIX, openaicom.imgix.net
+
+# 实时语音 (LiveKit)
+DOMAIN-SUFFIX, chatgpt.livekit.cloud
+DOMAIN-SUFFIX, host.livekit.cloud
+DOMAIN-SUFFIX, turn.livekit.cloud
+
+# Plus 订阅支付
+DOMAIN-SUFFIX, stripe.com
+
+## claude
+DOMAIN-SUFFIX, anthropic.com
+DOMAIN-SUFFIX, claude.ai
+DOMAIN-SUFFIX, claude.com
+DOMAIN-SUFFIX, prodregistryv2.org
+DOMAIN-SUFFIX, siftscience.com
